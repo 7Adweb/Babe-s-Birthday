@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Bittiiiii ❤️</title>
+
+<style>
+
+/* RESET */
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Segoe UI", sans-serif;
+}
+
+/* PREMIUM ANIMATED BACKGROUND */
+
+body {
+
+background: linear-gradient(
+-45deg,
+#ff9a9e,
+#fad0c4,
+#fbc2eb,
+#a18cd1
+);
+
+background-size: 400% 400%;
+animation: gradientMove 12s ease infinite;
+
+color: white;
+text-align: center;
+overflow-x: hidden;
+
+}
+
+@keyframes gradientMove {
+
+0% { background-position: 0% 50%; }
+50% { background-position: 100% 50%; }
+100% { background-position: 0% 50%; }
+
+}
+
+/* GLASS CARD */
+
+.container {
+
+margin: 40px auto;
+width: 90%;
+max-width: 650px;
+
+padding: 35px;
+
+border-radius: 18px;
+
+background: rgba(255,255,255,0.18);
+backdrop-filter: blur(12px);
+
+box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+
+}
+
+/* NAME ANIMATION */
+
+.name {
+
+font-size: 36px;
+font-weight: bold;
+margin-top: 10px;
+
+opacity: 0;
+
+animation: glow 2.5s forwards;
+
+}
+
+@keyframes glow {
+
+0% {
+opacity: 0;
+transform: translateY(-30px);
+}
+
+100% {
+opacity: 1;
+transform: translateY(0);
+text-shadow: 0 0 15px white;
+}
+
+}
+
+/* TEXT */
+
+p {
+
+font-size: 18px;
+margin: 20px 0;
+line-height: 1.6;
+
+}
+
+/* BUTTONS */
+
+button {
+
+padding: 14px 26px;
+margin: 10px;
+
+border: none;
+border-radius: 30px;
+
+font-size: 16px;
+font-weight: bold;
+
+cursor: pointer;
+
+transition: all 0.3s ease;
+
+background: linear-gradient(45deg, #ff6ec4, #7873f5);
+
+color: white;
+
+box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+
+}
+
+button:hover {
+
+transform: scale(1.08);
+
+box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+
+}
+
+.yes {
+
+background: linear-gradient(45deg,#22c55e,#16a34a);
+
+}
+
+.no {
+
+background: linear-gradient(45deg,#ef4444,#dc2626);
+
+}
+
+/* LIGHT MODE */
+
+.light-mode {
+
+background: linear-gradient(
+135deg,
+#ffffff,
+#f1f5f9
+);
+
+color: black;
+
+}
+
+/* MEMORY */
+
+.memory {
+
+display: none;
+margin-top: 25px;
+
+}
+
+.memory img {
+
+width: 260px;
+border-radius: 14px;
+margin-top: 15px;
+
+box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+
+position: fixed;
+bottom: -10px;
+
+font-size: 20px;
+
+animation: floatUp linear infinite;
+
+}
+
+@keyframes floatUp {
+
+0% {
+transform: translateY(0);
+opacity: 1;
+}
+
+100% {
+transform: translateY(-100vh);
+opacity: 0;
+}
+
+}
+
+/* LOVE LETTER MODAL */
+
+.modal {
+
+display: none;
+
+position: fixed;
+
+z-index: 1000;
+
+left: 0;
+top: 0;
+
+width: 100%;
+height: 100%;
+
+background: rgba(0,0,0,0.6);
+
+justify-content: center;
+align-items: center;
+
+}
+
+.modal-content {
+
+background: white;
+color: black;
+
+padding: 30px;
+
+border-radius: 14px;
+
+width: 90%;
+max-width: 500px;
+
+position: relative;
+
+animation: popup 0.4s ease;
+
+}
+
+@keyframes popup {
+
+from {
+transform: scale(0.7);
+opacity: 0;
+}
+
+to {
+transform: scale(1);
+opacity: 1;
+}
+
+}
+
+.close {
+
+position: absolute;
+
+right: 18px;
+top: 10px;
+
+font-size: 28px;
+
+cursor: pointer;
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+.name {
+font-size: 26px;
+}
+
+p {
+font-size: 16px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Birthday Madam Ji❤️</h1>
+
+<div class="name">
+Mahi Cutieeeeuuuuuuu babbbyyyy❤️
+</div>
+
+<p id="message">
+Click me 😊
+</p>
+
+<!-- POLL -->
+
+<div id="poll">
+
+<p>
+Do you wanna see what I made?
+</p>
+
+<button class="yes" onclick="showLove()">
+Yes
+</button>
+
+<button class="no" id="noBtn">
+No
+</button>
+
+</div>
+
+<!-- LOVE SECTION -->
+
+<div id="loveSection" style="display:none;">
+
+<p>
+
+You make my world brighter
+and my heart happier.
+From the day you came into my life, everything started to feel more meaningful and complete. The moments I have shared with you are some of the most precious memories I hold in my heart ❤️. Spending time with you has shown me what true happiness and comfort really feel like 😊. You understand me, support me, and stand by me in a way that makes our bond very special. I truly appreciate the love and care you give me every single day 💖. Being with you has taught me the value of trust, patience, and genuine connection. I feel grateful to have someone who loves me sincerely and makes my life brighter just by being in it 🌟. No matter where life takes us, I promise to always respect you, value you, and give my best to this relationship 🤝. You are not just someone I love, you are someone I deeply care about and never want to lose. Thank you for being such an important and beautiful part of my life 🌹.
+
+Happy Birthday ❤️
+
+</p>
+
+<button onclick="toggleTheme()">
+Change Theme
+</button>
+
+<button onclick="playMusic()">
+Play Music
+</button>
+
+<button onclick="decorate()">
+Decorate
+</button>
+
+<button onclick="openLetter()">
+Read My Letter 💌
+</button>
+
+<div class="memory" id="memory">
+
+<h2>
+Our Best Memory ❤️
+</h2>
+
+<img src="photo.jpg.jpeg">
+
+<p>
+
+This moment will always stay
+in my heart forever.
+Do you remember it ??????
+
+</p>
+
+</div>
+
+</div>
+
+<audio id="music">
+<source src="Makeyoumine.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<!-- LOVE LETTER -->
+
+<div id="letterModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeLetter()">
+×
+</span>
+
+<h2>
+A Letter For You ❤️
+</h2>
+
+<p>
+
+Happy Birthday to a truly wonderful and strong soul 🎂✨. May this new year of your life bring you endless success, confidence, and the courage to achieve every dream you are working so hard for. You deserve all the happiness, respect, and beautiful opportunities that life has to offer 🌸. Never doubt your strength, because you have the ability to rise higher and shine brighter with every step you take 🌟. I pray that Allah always protects you, guides you on the right path, and fills your heart with peace and joy 🤲. May your days be full of smiles, your efforts turn into achievements, and your future become everything you have ever wished for. And always remember, even if no one is by your side, I will be the one cheering the loudest for you 📣💖.
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+/* CHANGING LINES */
+
+const lines = [
+
+"You are my happiness ❤️",
+"My favorite notification",
+"My best decision",
+"My safe place",
+"My forever person",
+"The reason I smile"
+
+]
+
+let index = 0
+
+document.getElementById("message")
+.addEventListener("click", () => {
+
+index++
+
+if (index >= lines.length)
+index = 0
+
+document.getElementById("message")
+.innerText = lines[index]
+
+})
+
+/* YES BUTTON */
+
+function showLove() {
+
+document.getElementById("poll")
+.style.display = "none"
+
+document.getElementById("loveSection")
+.style.display = "block"
+
+document.getElementById("memory")
+.style.display = "block"
+
+launchCelebration()
+
+}
+
+/* THEME */
+
+function toggleTheme() {
+
+document.body.classList.toggle(
+"light-mode"
+)
+
+}
+
+/* MUSIC */
+
+function playMusic() {
+
+document.getElementById("music").play()
+
+}
+
+/* DECORATE */
+
+function decorate() {
+
+for (let i = 0; i < 60; i++) {
+
+let spark =
+document.createElement("div")
+
+spark.innerText = "✨"
+
+spark.style.position = "fixed"
+
+spark.style.left =
+Math.random() * 100 + "vw"
+
+spark.style.top = "-10px"
+
+spark.style.fontSize = "20px"
+
+document.body.appendChild(spark)
+
+let fall =
+Math.random() * 400 + 200
+
+spark.animate(
+
+[
+{ transform: "translateY(0)" },
+
+{
+transform:
+`translateY(${fall}px)`
+}
+
+],
+
+{
+duration: 2500
+}
+
+)
+
+setTimeout(() => {
+
+spark.remove()
+
+}, 2500)
+
+}
+
+}
+
+/* RUNNING NO BUTTON */
+
+const noBtn =
+document.getElementById("noBtn")
+
+noBtn.addEventListener(
+"mouseover",
+() => {
+
+const x =
+Math.random() * 300 - 150
+
+const y =
+Math.random() * 300 - 150
+
+noBtn.style.transform =
+`translate(${x}px, ${y}px)`
+
+}
+)
+
+/* FLOATING HEARTS */
+
+function createHeart() {
+
+let heart =
+document.createElement("div")
+
+heart.className = "heart"
+
+heart.innerText = "❤️"
+
+heart.style.left =
+Math.random() * 100 + "vw"
+
+heart.style.animationDuration =
+(Math.random() * 3 + 3) + "s"
+
+document.body.appendChild(heart)
+
+setTimeout(() => {
+
+heart.remove()
+
+}, 6000)
+
+}
+
+setInterval(createHeart, 400)
+
+/* PARTY POPPER CELEBRATION */
+
+function launchCelebration() {
+
+for (let i = 0; i < 40; i++) {
+
+let popper =
+document.createElement("div")
+
+popper.innerText = "🎉"
+
+popper.style.position = "fixed"
+
+popper.style.left =
+Math.random() * 100 + "vw"
+
+popper.style.top = "50%"
+
+popper.style.fontSize = "28px"
+
+document.body.appendChild(popper)
+
+let x =
+Math.random() * 400 - 200
+
+let y =
+Math.random() * -400
+
+popper.animate(
+
+[
+{ transform: "translate(0,0)", opacity: 1 },
+
+{
+transform:
+`translate(${x}px, ${y}px)`,
+
+opacity: 0
+
+}
+
+],
+
+{
+duration: 1500
+}
+
+)
+
+setTimeout(() => {
+
+popper.remove()
+
+}, 1500)
+
+}
+
+}
+
+/* LOVE LETTER */
+
+function openLetter() {
+
+document.getElementById(
+"letterModal"
+).style.display = "flex"
+
+}
+
+function closeLetter() {
+
+document.getElementById(
+"letterModal"
+).style.display = "none"
+
+}
+
+window.onclick = function(event) {
+
+let modal =
+document.getElementById(
+"letterModal"
+)
+
+if (event.target == modal) {
+
+modal.style.display = "none"
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
